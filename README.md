@@ -33,3 +33,8 @@ Le mode aperçu est réservé à l'organisateur : ne pas transmettre cette adres
 - Pour repartir de zéro pendant les tests, effacer les données du site dans les paramètres du navigateur.
 
 Remarque : la progression est propre à chaque navigateur et appareil. Si la joueuse change d'appareil ou de navigateur, son avancement ne sera pas transféré automatiquement.
+
+
+## Ouverture des missions
+
+La première mission est accessible dès le 1er décembre 2026 à 00:00 (heure de Paris). Il n’y a pas d’heure de lancement supplémentaire : le déverrouillage se fait automatiquement selon la date à Paris. Si le site est déjà publié, remplace bien les fichiers `app.js` et `index.html` sur GitHub Pages, puis recharge la page en forçant l’actualisation.
